@@ -21,7 +21,7 @@ User Query → SemanticRouter → Memory Search → Agent Spawning → Attention
 | Quant Risk Analyst | VaR, factor models, portfolio opt | "Run mean-variance optimization" |
 | Macro Analyst | Monetary policy, FX, sovereign | "Taylor Rule rate for 3% inflation" |
 | ESG Analyst | ESG scoring, carbon, green bonds | "Score ESG for a mining company" |
-| Private Markets Analyst | PE, VC, real assets, restructuring | "Model a 5-year LBO with 4x leverage" |
+| Private Markets Analyst | PE, VC, real assets, restructuring, institutional RE | "Model a 5-year LBO with 4x leverage" |
 
 ## Pipeline Features
 
@@ -32,7 +32,7 @@ User Query → SemanticRouter → Memory Search → Agent Spawning → Attention
 - **3 memory backends** — `postgres` (ruvector-postgres with pgvector HNSW), `sqlite` (default, AgentDB), or `local` (in-memory)
 - **Skill injection** — Each agent receives domain-specific CFA skills (valuation, markets, risk, regulatory) as system prompt context
 
-## 20 Slash Commands
+## 25 Slash Commands
 
 Available as `/cfa:<command>` in Claude Code:
 
@@ -43,6 +43,10 @@ Available as `/cfa:<command>` in Claude Code:
 **Private Equity:** `screen-deal`, `ic-memo`, `dd-checklist`, `value-creation`
 
 **Wealth Management:** `financial-plan`, `client-review`
+
+**Credit & Fixed Income:** `credit-analysis`, `bond-analysis`, `derivatives-valuation`
+
+**Real Estate:** `property-valuation`, `acquisition-model`
 
 **Geopolitical:** `conflict-risk`, `disaster-monitor`, `trade-policy`, `alt-data`
 

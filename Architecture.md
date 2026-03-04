@@ -6,7 +6,7 @@
 crates/corp-finance-core    Rust library — all financial math (128-bit Decimal)
 crates/corp-finance-cli     Rust CLI — command-line interface
 packages/bindings           napi-rs — Node.js native bindings (JSON string boundary)
-packages/mcp-server         TypeScript MCP server — 200 tools with Zod schema validation
+packages/mcp-server         TypeScript MCP server — 206 tools with Zod schema validation
 packages/data-mcp-server    TypeScript MCP server — 121 external data tools (FRED, EDGAR, FIGI, Yahoo Finance, World Bank, geopolitical)
 packages/vendor-mcp-server  TypeScript MCP server — 87 vendor integration tools (LSEG, S&P, FactSet, Morningstar, Moody's, PitchBook)
 packages/agents             Multi-agent CFA analyst system (pipeline, routing, coordination)
@@ -43,7 +43,7 @@ packages/agents             Multi-agent CFA analyst system (pipeline, routing, c
 ├── Cargo.toml                    # Workspace root
 ├── crates/
 │   ├── corp-finance-core/        # Rust library (all financial math)
-│   │   └── src/                  # 71 domain modules
+│   │   └── src/                  # 72 domain modules
 │   └── corp-finance-cli/         # CLI binary
 ├── packages/
 │   ├── bindings/                 # napi-rs Node.js bindings
@@ -59,6 +59,6 @@ packages/agents             Multi-agent CFA analyst system (pipeline, routing, c
 ├── .claude/
 │   ├── agents/cfa/               # Agent definition files (9 analysts)
 │   ├── skills/                   # 36 skill files
-│   └── commands/cfa/             # 20 slash commands
+│   └── commands/cfa/             # 25 slash commands
 └── .github/workflows/            # CI, publish, release
 ```

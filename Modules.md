@@ -1,6 +1,6 @@
 # Modules
 
-71 Rust domain modules behind Cargo feature flags, exposing 200 MCP tools via napi bindings.
+72 Rust domain modules behind Cargo feature flags, exposing 206 MCP tools via napi bindings.
 
 ## Module Reference
 
@@ -77,6 +77,18 @@
 | 20 | Emerging Markets | `emerging_markets` | 5 | Country risk premium, political risk, EM bonds/equity |
 | 20 | Index Construction | `index_construction` | 5 | Weighting, rebalancing, tracking error, smart beta, reconstitution |
 | 20 | Financial Forensics | `financial_forensics` | 5 | Benford's Law, DuPont, Z-Scores, peer benchmarking, red flags |
+| 22 | Institutional Real Estate | `institutional_real_estate` | 6 | Rent roll, comparable sales, HBU, replacement cost, NCREIF benchmarking, acquisition model |
+
+## Institutional Real Estate Tools (6)
+
+| Tool | Description |
+|------|-------------|
+| `rent_roll_analysis` | Argus-style tenant-by-tenant cash flow modeling with WALT, rollover schedules, mark-to-market |
+| `comparable_sales` | Adjustment grid methodology (±50% cap) with 3-method reconciliation (equal-weight, user-weight, most-similar) |
+| `hbu_analysis` | Highest-and-best-use 4-test sequential framework (legal, physical, financial, productive) with short-circuit |
+| `replacement_cost` | Cost approach with Marshall & Swift methodology, 3-tier depreciation (physical, functional, external) |
+| `ncreif_benchmark` | NCREIF/ODCE quarterly attribution (income + appreciation + leverage), alpha/beta/tracking error |
+| `acquisition_model` | Hold/sell/develop/value-add NPV comparison with go/no-go decision matrix |
 
 ## Workflow Tools (5)
 

@@ -15,3 +15,5 @@ Architecture Decision Records are stored in [`docs/adr/`](https://github.com/fal
 | ADR-009 | Workflow Rust Auditability | Accepted |
 | ADR-010 | Multi-Source Data Integration | Accepted |
 | ADR-011 | Geopolitical Data Integration | Accepted |
+| ADR-012 | Gap Analysis Remediation | Accepted |
+| ADR-013 | Institutional Real Estate Analytics | Accepted |

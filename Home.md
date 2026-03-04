@@ -5,7 +5,7 @@ Welcome to the corp-finance-mcp wiki — the technical reference for the institu
 ## Pages
 
 - **[Architecture](Architecture)** — System architecture, package layout, and design principles
-- **[Modules](Modules)** — All 71 Rust domain modules and 200 MCP tools
+- **[Modules](Modules)** — All 72 Rust domain modules and 206 MCP tools
 - **[Multi-Agent Pipeline](Multi-Agent-Pipeline)** — 9 specialist analysts, HNSW routing, swarm coordination
 - **[Data Sources](Data-Sources)** — External data integrations (FRED, EDGAR, World Bank, FMP, geopolitical, vendor)
 - **[Build & Test](Build-and-Test)** — Building from source, running tests, CI/CD
